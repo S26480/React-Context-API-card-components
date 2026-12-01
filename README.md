@@ -1,3 +1,4 @@
+
 # React Card Components using Context API
 
 ## Project Overview
@@ -27,6 +28,7 @@ The application displays three reusable profile cards, each containing a person'
 
 ## Project Structure
 
+```text
 src/
 │
 ├── components/
@@ -43,6 +45,7 @@ src/
 ├── App.css
 ├── index.css
 └── main.jsx
+```
 
 ## React Concepts Implemented
 
@@ -74,33 +77,41 @@ Follow these steps to run the project locally.
 
 ```bash
 git clone <your-repository-url>
+```
 
-2. Navigate to the project directory
+### 2. Navigate to the project folder
+
 ```bash
-cd cardcontextapi
+cd <your-project-folder>
+```
 
+### 3. Install dependencies
 
-3. Install dependencies
 ```bash
 npm install
+```
 
+### 4. Start the development server
 
-4. Start the development server
 ```bash
 npm run dev
+```
 
+Open the local URL displayed in the terminal to view the application in your browser.
 
-5. Open the application
-Open the localhost URL displayed in your terminal.
-Learning Outcome
+## Learning Outcomes
+
 Through this project, I gained practical experience in:
+
 - Understanding React Context API.
-- Managing and sharing data between components.
-- Creating reusable React components.
-- Using the useContext() Hook.
+- Creating and managing reusable components.
+- Sharing data between components.
+- Using React Hooks such as `useContext()`.
+- Dynamically rendering components using JavaScript `map()`.
 - Building responsive user interfaces using CSS.
 
-Author
-Sameeha
+## Author
 
-LinkedIn: https://www.linkedin.com/in/sameeha-a-/
+**Sameeha**
+
+LinkedIn: [Connect with me](https://www.linkedin.com/in/sameeha-a/)
