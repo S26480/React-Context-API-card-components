@@ -75,22 +75,22 @@ Follow these steps to run the project locally.
 ```bash
 git clone <your-repository-url>
 
-### 2. Navigate to the project directory
+2. Navigate to the project directory
 ```bash
 cd cardcontextapi
 
 
-### 3. Install dependencies
+3. Install dependencies
 ```bash
 npm install
 
 
-### 4. Start the development server
+4. Start the development server
 ```bash
 npm run dev
 
 
-### 5. Open the application
+5. Open the application
 Open the localhost URL displayed in your terminal.
 Learning Outcome
 Through this project, I gained practical experience in:
