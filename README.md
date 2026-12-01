@@ -112,6 +112,6 @@ Through this project, I gained practical experience in:
 
 ## Author
 
-**Sameeha**
+**Sameeha A**
 
 LinkedIn: (https://www.linkedin.com/in/sameeha-a/)
