@@ -114,4 +114,4 @@ Through this project, I gained practical experience in:
 
 **Sameeha**
 
-LinkedIn: [Connect with me](https://www.linkedin.com/in/sameeha-a/)
+LinkedIn: (https://www.linkedin.com/in/sameeha-a/)
