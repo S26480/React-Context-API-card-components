@@ -1,6 +1,7 @@
-const Button=({ name })=>{
-    return (
-        <button className="btn">
+
+const Button=({ name, onClick })=>{
+    return(
+        <button className="btn" onClick={onClick}>
             {name}
         </button>
     );
